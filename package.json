@@ -55,7 +55,7 @@
   "dependencies": {
     "@adobe/css-tools": "^5.0.0",
     "debug": "^4.4.3",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "parse-css-font": "^4.0.0",
     "valid-url": "^1.0.9"
   },
